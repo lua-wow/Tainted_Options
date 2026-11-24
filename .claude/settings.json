@@ -1,0 +1,10 @@
+{
+    "permissions": {
+        "additionalDirectories": [
+            "~/.github/addons/Tainted"
+        ],
+        "deny": [
+            "Edit(~/.github/addons/Tainted/**)"
+        ]
+    }
+}

@@ -1,0 +1,13 @@
+## Interface: 11509, 20506, 38002, 50504, 120105, 16001
+## Title: |cffff8000Tainted|r Options
+## Notes: Configuration panel for Tainted
+## Version: 0.0.0
+## Author: Luaerror <pedrozc90@gmail.com>
+
+## RequiredDeps: Tainted
+## LoadOnDemand: 1
+
+## X-Website: https://github.com/lua-wow/Tainted_Options
+## X-Maintainer: Luaerror
+
+Tainted_Options.lua
