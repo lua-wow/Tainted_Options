@@ -1,4 +1,4 @@
-## Interface: 11509, 20506, 38002, 50504, 120105, 16001
+## Interface: 11509, 20506, 38002, 50504, 120107, 16001
 ## Title: |cffff8000Tainted|r Options
 ## Notes: Configuration panel for Tainted
 ## Version: 0.0.0
